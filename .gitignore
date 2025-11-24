@@ -1,0 +1,17 @@
+# Images and large data files
+images/
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.blend
+*.blend1
+*.qgz
+
+# Python
+__pycache__/
+*.pyc
+
+# System
+.DS_Store
